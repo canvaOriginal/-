@@ -1,0 +1,26 @@
+.header{
+  padding: 17px 0;
+
+  &__nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  &__navigation{
+    width: 557px;
+    height: 24px;
+    font-family: Magneto, sans-serif;
+
+  }
+
+  &__trial{
+    background: #01996D;
+    padding: 14px 30px;
+    font-size: 20px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+  }
+
+}
